@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-sans: var(--font-poppins);
+}
+
 @theme {
   --color-theme-red: hsl(0, 78%, 62%);
   --color-theme-cyan: hsl(180, 62%, 55%);
@@ -8,6 +12,4 @@
   --color-theme-very-dark-blue: hsl(234, 12%, 34%);
   --color-theme-grayish-blue: hsl(229, 6%, 66%);
   --color-theme-light-gray: hsl(0, 0%, 98%);
-
-  --font-poppins: Poppins, san-serif;
 }

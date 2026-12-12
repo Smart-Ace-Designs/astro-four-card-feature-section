@@ -21,8 +21,8 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Poppins",
+      provider: fontProviders.google(),
       cssVariable: "--font-poppins",
       weights: [200, 400, 600],
       styles: ["normal"],
